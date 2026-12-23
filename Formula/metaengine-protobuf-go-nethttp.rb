@@ -8,28 +8,28 @@
 class MetaengineProtobufGoNethttp < Formula
   desc "Generate Go net/http clients and models from Protocol Buffers definitions"
   homepage "https://github.com/meta-engine/metaengine-protobuf-go-nethttp"
-  version "1.0.0"
+  version "1.1.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/meta-engine/metaengine-protobuf-go-nethttp/releases/download/v1.0.0/metaengine-protobuf-go-nethttp_darwin_arm64.tar.gz"
-      sha256 "11c4cdbff52e98ebb769131c134cfefd0a161d701e2465d15b4509ce68e3c183"
+      url "https://github.com/meta-engine/metaengine-protobuf-go-nethttp/releases/download/v1.1.0/metaengine-protobuf-go-nethttp_darwin_arm64.tar.gz"
+      sha256 "2a86ffcaacca6f13d9c690f5397825d58268ba97531206e6316eb17ac9bb86a0"
     end
     on_intel do
-      url "https://github.com/meta-engine/metaengine-protobuf-go-nethttp/releases/download/v1.0.0/metaengine-protobuf-go-nethttp_darwin_amd64.tar.gz"
-      sha256 "17a3d955b435a8394279bfda1327a2166d368f355cfd2bb4fdccb8503798fbfe"
+      url "https://github.com/meta-engine/metaengine-protobuf-go-nethttp/releases/download/v1.1.0/metaengine-protobuf-go-nethttp_darwin_amd64.tar.gz"
+      sha256 "6a54b4503e9206059563521a3576187a882c99169034694591d896cd8d3b583d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/meta-engine/metaengine-protobuf-go-nethttp/releases/download/v1.0.0/metaengine-protobuf-go-nethttp_linux_arm64.tar.gz"
-      sha256 "5583d857f673e77eea2fc95615288125ff4883ac43eb020cfa212bfca9b890c1"
+      url "https://github.com/meta-engine/metaengine-protobuf-go-nethttp/releases/download/v1.1.0/metaengine-protobuf-go-nethttp_linux_arm64.tar.gz"
+      sha256 "9a271cb494d0ce81f4c93b3c82922e70cf105e491c52820e42da1e3cc5db719d"
     end
     on_intel do
-      url "https://github.com/meta-engine/metaengine-protobuf-go-nethttp/releases/download/v1.0.0/metaengine-protobuf-go-nethttp_linux_amd64.tar.gz"
-      sha256 "6c170dbdd8a5a76e4a094e13784b0193467a9d28a4b139588cf7f7a91ef98e8c"
+      url "https://github.com/meta-engine/metaengine-protobuf-go-nethttp/releases/download/v1.1.0/metaengine-protobuf-go-nethttp_linux_amd64.tar.gz"
+      sha256 "2f8374da9e4f7c8a3c4b5610cb5637af069cd751855000118c6976a473c0cad0"
     end
   end
 
