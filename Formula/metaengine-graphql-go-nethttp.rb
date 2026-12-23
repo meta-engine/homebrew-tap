@@ -8,28 +8,28 @@
 class MetaengineGraphqlGoNethttp < Formula
   desc "Generate Go net/http clients and models from GraphQL schemas"
   homepage "https://github.com/meta-engine/metaengine-graphql-go-nethttp"
-  version "1.0.0"
+  version "1.1.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/meta-engine/metaengine-graphql-go-nethttp/releases/download/v1.0.0/metaengine-graphql-go-nethttp_darwin_arm64.tar.gz"
-      sha256 "4604b3dbac7955a6b62938b4589fcd3913354f3fc809d4d69a5d0c6bf5451cbd"
+      url "https://github.com/meta-engine/metaengine-graphql-go-nethttp/releases/download/v1.1.0/metaengine-graphql-go-nethttp_darwin_arm64.tar.gz"
+      sha256 "b9a7869c15469eb72f6c277ce87322bcdf9c2f77d7241c2490dcfdb9a800a1b8"
     end
     on_intel do
-      url "https://github.com/meta-engine/metaengine-graphql-go-nethttp/releases/download/v1.0.0/metaengine-graphql-go-nethttp_darwin_amd64.tar.gz"
-      sha256 "94e5d716abbdd56dd42f2da2a130322f6cd542f2f2c4de172127fa79faa3b82b"
+      url "https://github.com/meta-engine/metaengine-graphql-go-nethttp/releases/download/v1.1.0/metaengine-graphql-go-nethttp_darwin_amd64.tar.gz"
+      sha256 "6cfdc6005b928a4e49bce7b99481c3d6252085606244a02328920eb29bf0b1e5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/meta-engine/metaengine-graphql-go-nethttp/releases/download/v1.0.0/metaengine-graphql-go-nethttp_linux_arm64.tar.gz"
-      sha256 "e597cb9ac73fd12faeea8d9a67b0c508f67aa0649588444fd8e7c48954ab965e"
+      url "https://github.com/meta-engine/metaengine-graphql-go-nethttp/releases/download/v1.1.0/metaengine-graphql-go-nethttp_linux_arm64.tar.gz"
+      sha256 "e860afa166147de92943f3752d4cad35c153ca088aa6d7c01f483b44a3cc1b2f"
     end
     on_intel do
-      url "https://github.com/meta-engine/metaengine-graphql-go-nethttp/releases/download/v1.0.0/metaengine-graphql-go-nethttp_linux_amd64.tar.gz"
-      sha256 "8f7e83ca6576e4254766cb1287cb9a3998c35bdc06e3d3b70704340b46fbabe2"
+      url "https://github.com/meta-engine/metaengine-graphql-go-nethttp/releases/download/v1.1.0/metaengine-graphql-go-nethttp_linux_amd64.tar.gz"
+      sha256 "eca1aa04fd30580b06dcb868b90dcda3b48b2f5292c9cba201e21f1a820b3485"
     end
   end
 
