@@ -8,28 +8,28 @@
 class MetaengineOpenapiGoNethttp < Formula
   desc "Generate Go net/http clients and models from OpenAPI specifications"
   homepage "https://github.com/meta-engine/metaengine-openapi-go-nethttp"
-  version "1.2.0"
+  version "1.2.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/meta-engine/metaengine-openapi-go-nethttp/releases/download/v1.2.0/metaengine-openapi-go-nethttp_darwin_arm64.tar.gz"
-      sha256 "5a212e980259d49670a55aa831e01a03f331df09c4e81d8c5d4cdeab69c9d85a"
+      url "https://github.com/meta-engine/metaengine-openapi-go-nethttp/releases/download/v1.2.1/metaengine-openapi-go-nethttp_darwin_arm64.tar.gz"
+      sha256 "053e080a1d46ec91297e1f24cb15be15078dba0b7c1c866cff574ab49f589d08"
     end
     on_intel do
-      url "https://github.com/meta-engine/metaengine-openapi-go-nethttp/releases/download/v1.2.0/metaengine-openapi-go-nethttp_darwin_amd64.tar.gz"
-      sha256 "567a753f6aeb505e6102becd0ffba8cf7169a82dbdd2136b4aebf945e66a8ec7"
+      url "https://github.com/meta-engine/metaengine-openapi-go-nethttp/releases/download/v1.2.1/metaengine-openapi-go-nethttp_darwin_amd64.tar.gz"
+      sha256 "60c9053bfce404e9cbac6d7dfe7acd4f130f35088b4f2179fa5eec974791a6aa"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/meta-engine/metaengine-openapi-go-nethttp/releases/download/v1.2.0/metaengine-openapi-go-nethttp_linux_arm64.tar.gz"
-      sha256 "941ef57de1132540f2c21c2e1f974387464cb841c31b4ccb33f4fbfb75c645e4"
+      url "https://github.com/meta-engine/metaengine-openapi-go-nethttp/releases/download/v1.2.1/metaengine-openapi-go-nethttp_linux_arm64.tar.gz"
+      sha256 "43cfc66160030510046d0ff10238dbadaa7bfff47252dc94dcda11305291fdf6"
     end
     on_intel do
-      url "https://github.com/meta-engine/metaengine-openapi-go-nethttp/releases/download/v1.2.0/metaengine-openapi-go-nethttp_linux_amd64.tar.gz"
-      sha256 "e243b9e0c7a29b4c2a1cd9b3e5e14660c9a10c2e802bd5df231969d4cf0cbfe4"
+      url "https://github.com/meta-engine/metaengine-openapi-go-nethttp/releases/download/v1.2.1/metaengine-openapi-go-nethttp_linux_amd64.tar.gz"
+      sha256 "746e01ba984ca22bbc7548fccabcb25aa20b6aceda74e1ff05f68ede35455acd"
     end
   end
 
